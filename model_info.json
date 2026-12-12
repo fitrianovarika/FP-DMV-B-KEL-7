@@ -1,0 +1,84 @@
+{
+  "best_model": "XGBoost",
+  "smote": true,
+  "features": [
+    "lead_time",
+    "avg_price_per_room",
+    "no_of_special_requests",
+    "arrival_month",
+    "no_of_previous_bookings_not_canceled",
+    "no_of_previous_cancellations",
+    "repeated_guest",
+    "no_of_week_nights",
+    "no_of_weekend_nights",
+    "no_of_adults",
+    "no_of_children",
+    "required_car_parking_space",
+    "type_of_meal_plan",
+    "room_type_reserved",
+    "market_segment_type"
+  ],
+  "threshold": 0.5,
+  "n_train": 20708,
+  "cv_metrics": {
+    "Regresi Logistik": {
+      "F1": 0.6690260443209892,
+      "ROC-AUC": 0.8592673468177333,
+      "MCC": 0.5194071300571547
+    },
+    "Random Forest": {
+      "F1": 0.7299232817349848,
+      "ROC-AUC": 0.9039469521057988,
+      "MCC": 0.6289440763079202
+    },
+    "XGBoost": {
+      "F1": 0.741251095796746,
+      "ROC-AUC": 0.9165241737364699,
+      "MCC": 0.6462230661931074
+    }
+  },
+  "test_metrics": {
+    "Regresi Logistik": {
+      "Accuracy": 0.7703746620316725,
+      "Precision": 0.5732609768130241,
+      "Recall": 0.7819650067294751,
+      "F1": 0.6615428408767435,
+      "ROC-AUC": 0.8553486385754219,
+      "MCC": 0.5075885462876423
+    },
+    "Random Forest": {
+      "Accuracy": 0.8538045577443029,
+      "Precision": 0.7698001480384901,
+      "Recall": 0.6998654104979811,
+      "F1": 0.7331688403242862,
+      "ROC-AUC": 0.904533683100779,
+      "MCC": 0.6341654434582459
+    },
+    "XGBoost": {
+      "Accuracy": 0.8588258014677481,
+      "Precision": 0.7810871183916605,
+      "Recall": 0.7059219380888291,
+      "F1": 0.7416048073524214,
+      "ROC-AUC": 0.9151294166281465,
+      "MCC": 0.6463909201416285
+    }
+  },
+  "feature_importance": {
+    "lead_time": 1.3336999416351318,
+    "no_of_special_requests": 1.2587000131607056,
+    "avg_price_per_room": 0.6140999794006348,
+    "market_segment_type_Online": 0.5473999977111816,
+    "arrival_month": 0.45260000228881836,
+    "no_of_week_nights": 0.25519999861717224,
+    "required_car_parking_space": 0.19040000438690186,
+    "no_of_weekend_nights": 0.17589999735355377,
+    "repeated_guest": 0.08460000157356262,
+    "market_segment_type_Offline": 0.07819999754428864,
+    "type_of_meal_plan_Meal Plan 1": 0.07559999823570251,
+    "no_of_adults": 0.0640999972820282
+  },
+  "importance_type": "mean |SHAP| pada data uji",
+  "sklearn_version": "1.6.1",
+  "xgboost_version": "3.4.1",
+  "imblearn_version": "0.14.2"
+}
